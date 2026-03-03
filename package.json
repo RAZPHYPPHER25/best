@@ -1,0 +1,24 @@
+{
+  "name": "cypress-project",
+  "version": "1.0.0",
+  "description": "A Cypress project configured automatically",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^20.1.2",
+    "@bahmutov/cypress-esbuild-preprocessor": "latest",
+    "cypress": "^15.10.0",
+    "cypress-xpath": "^2.0.1",
+    "eslint": "^4.1.1",
+    "eslint-plugin-cypress": "^2.15.2",
+    "multiple-cucumber-html-reporter": "latest"
+  },
+  "cypress-cucumber-preprocessor": {
+    "json": {
+      "enabled": true,
+      "output": "reports/json/results.json"
+    }
+  }
+}
